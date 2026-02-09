@@ -1,0 +1,37 @@
+curl -X POST https://n8n.alphabase.co/webhook-test/whatsapp-webhook  \
+-H "Content-Type: application/json"  \
+-d '{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "562375706884756",
+      "changes": [
+        {
+          "field": "messages",
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "+15551554942",
+              "phone_number_id": "646524231876206"
+            },
+            "contacts": [
+              {
+                "profile": { "name": "Test User" },
+                "wa_id": "1234567890"
+              }
+            ],
+            "messages": [
+              {
+                "from": "1234567890",
+                "id": "wamid.ID",
+                "timestamp": "1610227200",
+                "text": { "body": "Hello bot!" },
+                "type": "text"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

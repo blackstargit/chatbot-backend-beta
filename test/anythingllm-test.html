@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <title>Chatbot Widget Test</title>
+        <link rel="stylesheet" href="http://localhost:3000/myapp.css">
+    </head>
+
+    <body>
+        <h1>Chatbot Widget Test</h1>
+        <p>This is a page to test embedding the chatbot widget.</p>
+
+        <!-- 💬 Chatbot will mount here -->
+        <div id="chatbot-root"></div>
+
+        <!-- Import your built JS -->
+        <script src="http://localhost:3000/chatbot-widget.iife.js"></script>
+
+        <script>
+            // Wait until script loaded
+            window.addEventListener('DOMContentLoaded', function () {
+                NoFormAICloneWidget.initChatbot(
+                    document.getElementById('chatbot-root'),
+                    {
+                        apiKey: "demo-api-key",
+                        apiBaseUrl: "https://api.example.com",
+                        chatbotName: "CrewBot",
+                        initialGreeting: "Hello! How can I assist you today?",
+                        theme: {
+                            primary: "#3b82f6",
+                            assistantBubble: "#f1f5f9",
+                            assistantText: "#0f172a",
+                            userBubble: "#3b82f6",
+                            userText: "#ffffff",
+                            headerBackground: "#3b82f6",
+                            headerText: "#ffffff"
+                        },
+                        quickReplies: ["Get started", "Contact support", "Pricing"]
+                    }
+                );
+            });
+        </script>
+    </body>
+
+</html>

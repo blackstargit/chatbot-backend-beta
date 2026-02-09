@@ -1,0 +1,1 @@
+This is a test document for LightRAG. It contains information about AI and chatbots. NoForm.ai is a chatbot platform that uses RAG technology to provide accurate responses based on document context.

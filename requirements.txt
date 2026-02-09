@@ -1,0 +1,28 @@
+# Core API requirements
+fastapi
+uvicorn
+pydantic
+python-dotenv
+python-jose
+python-multipart
+
+# Database and storage
+supabase
+lightrag-hku[api]
+
+# LLM and document processing
+openai
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+tiktoken
+
+# Document processing
+pypdf
+docx2txt
+beautifulsoup4
+
+# Utilities
+requests
+posthog
